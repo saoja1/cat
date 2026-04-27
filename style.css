@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma;
+    margin: 0;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    animation: bgMove 10s infinite alternate;
+}
+
+/* Õ—ﬂ… ··Œ·›Ì… */
+@keyframes bgMove {
+    0% { background-position: left; }
+    100% { background-position: right; }
+}
+
+/* «·ÂÌœ—, »·ﬂ  ŒÊ‘ œ—Ã… «” «– „Õ„œ */
+header {
+    text-align: center;
+    padding: 20px;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* ’‰œÊﬁ «·ﬂÊÌ“ */
+#quizForm {
+    background: white;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    animation: fadeIn 1s ease;
+}
+
+/* ŸÂÊ— ‰«⁄„ */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* «·ﬂ«—œ */
+.question {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+/*  √ÀÌ— hover */
+.question:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* «·’Ê— */
+.question img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+/*  ﬂ»Ì— «·’Ê—… */
+.question img:hover {
+    transform: scale(1.05);
+}
+
+/* «·ŒÌ«—«  */
+label {
+    display: inline-block;
+    margin: 10px;
+    padding: 8px 15px;
+    background: #eee;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/*  √ÀÌ— hover ··ŒÌ«—«  */
+label:hover {
+    background: #667eea;
+    color: white;
+}
+
+/* ≈Œ›«¡ «·—«œÌÊ */
+input[type="radio"] {
+    display: none;
+}
+
+/* ⁄‰œ «·«Œ Ì«— */
+input[type="radio"]:checked + label {
+    background: #667eea;
+    color: white;
+}
+
+/* “— (≈–«  ” Œœ„ button) */
+button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+    font-size: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/*  √ÀÌ— «·“— */
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* “— Go! («·—«»ÿ) */
+.go-btn {
+    display: block;
+    width: 140px;
+    margin: 30px auto;
+    padding: 14px;
+    text-align: center;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Hover ··“— */
+.go-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
